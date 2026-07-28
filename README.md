@@ -521,6 +521,6 @@ Free for personal and commercial use.
 Developed with Python and Pillow.
 Written by Yevgenyi Storozhenko
 
-Version:
+Version: v1.0.0
 
 **IconBuilder v1.0**
